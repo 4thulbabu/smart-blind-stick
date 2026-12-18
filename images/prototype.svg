@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}
+      .title{font:700 28px Arial, sans-serif; fill:#1f2937}
+      .label{font:600 16px Arial, sans-serif; fill:#111827}
+      .note{font:14px Arial, sans-serif; fill:#374151}
+      .small{font:12px Arial, sans-serif; fill:#4b5563}
+      .line{stroke:#6b7280; stroke-width:2; fill:none}
+      .arrow{stroke:#2563eb; stroke-width:2; fill:none; marker-end:url(#arrow)}
+      .part{stroke:#374151; stroke-width:2}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="800"/>
+
+  <text class="title" x="60" y="55">Smart Blind Stick – Prototype Concept</text>
+  <text class="note" x="60" y="82">Sensor-equipped white cane with haptic/audio alerts (concept diagram)</text>
+
+  <!-- Cane body -->
+  <rect x="210" y="140" width="28" height="520" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+  <!-- Red lower segment -->
+  <rect x="210" y="560" width="28" height="60" rx="4" fill="#ef4444" stroke="#b91c1c" stroke-width="1"/>
+  <!-- Tip -->
+  <path d="M210,660 L238,660 L235,710 Q224,730 213,710 Z" fill="#374151" stroke="#111827" stroke-width="2"/>
+  <!-- Handle -->
+  <path d="M170,150 Q160,110 200,100 L270,100 Q310,100 305,145 L290,150 Q285,125 260,125 L210,125 Q185,125 185,150 Z" fill="#111827" stroke="#111827" stroke-width="2"/>
+  <rect x="188" y="140" width="100" height="30" rx="8" fill="#1f2937" stroke="#111827" stroke-width="2"/>
+  <!-- Wrist strap -->
+  <path d="M290,130 C340,130 345,180 305,185 C280,188 275,165 290,155" fill="none" stroke="#374151" stroke-width="3"/>
+
+  <!-- Sensor module -->
+  <rect x="160" y="230" width="130" height="70" rx="10" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <!-- Ultrasonic eyes -->
+  <circle cx="200" cy="265" r="18" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+  <circle cx="200" cy="265" r="8" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <circle cx="250" cy="265" r="18" fill="#d1d5db" stroke="#374151" stroke-width="2"/>
+  <circle cx="250" cy="265" r="8" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+  <text class="small" x="185" y="318" text-anchor="middle" transform="translate(40,0)">Ultrasonic sensor</text>
+
+  <!-- Enclosure on handle area -->
+  <rect x="120" y="360" width="120" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text class="small" x="180" y="395" text-anchor="middle">Controller PCB</text>
+  <text class="small" x="180" y="412" text-anchor="middle">+ Battery</text>
+  <text class="small" x="180" y="429" text-anchor="middle">(inside enclosure)</text>
+
+  <!-- Switch -->
+  <rect x="250" y="380" width="35" height="14" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="268" y="376" width="10" height="8" rx="2" fill="#d97706"/>
+
+  <!-- USB port -->
+  <rect x="120" y="420" width="18" height="10" rx="2" fill="#9ca3af" stroke="#4b5563" stroke-width="1"/>
+
+  <!-- Vibration icon -->
+  <path d="M260 455 q10 -10 0 -20 q-10 -10 0 -20" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M270 455 q10 -10 0 -20 q-10 -10 0 -20" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M250 455 q10 -10 0 -20 q-10 -10 0 -20" fill="none" stroke="#f59e0b" stroke-width="2"/>
+
+  <!-- Callouts -->
+  <line class="arrow" x1="430" y1="120" x2="295" y2="125"/>
+  <text class="label" x="440" y="125">Ergonomic grip + wrist strap</text>
+  <text class="note" x="440" y="145">Comfortable, non-slip, prevents drops</text>
+
+  <line class="arrow" x1="430" y1="250" x2="292" y2="260"/>
+  <text class="label" x="440" y="245">Ultrasonic obstacle sensor</text>
+  <text class="note" x="440" y="265">Detects objects ahead (2–200 cm). Use JSN-SR04T for outdoor/water resistance.</text>
+
+  <line class="arrow" x1="430" y1="360" x2="288" y2="388"/>
+  <text class="label" x="440" y="355">Power/mode switch</text>
+  <text class="note" x="440" y="375">Power ON/OFF, Vibrate-only / Vibrate+Buzzer mode</text>
+
+  <line class="arrow" x1="430" y1="430" x2="242" y2="405"/>
+  <text class="label" x="440" y="425">Electronics enclosure</text>
+  <text class="note" x="440" y="445">Custom PCB (ATmega328P-AU), 18650 Li-ion, TP4056 charger, 5V boost</text>
+
+  <line class="arrow" x1="430" y1="500" x2="140" y2="430"/>
+  <text class="label" x="440" y="495">USB charging port</text>
+  <text class="note" x="440" y="515">Charge via TP4056 (with protection)</text>
+
+  <line class="arrow" x1="430" y1="560" x2="280" y2="445"/>
+  <text class="label" x="440" y="555">Haptic feedback (vibration motor)</text>
+  <text class="note" x="440" y="575">PWM-driven motor; stronger/faster when obstacle is closer</text>
+
+  <line class="arrow" x1="430" y1="640" x2="240" y2="600"/>
+  <text class="label" x="440" y="635">Reflective band / white cane body</text>
+  <text class="note" x="440" y="655">High visibility for others; standard cane usability retained</text>
+
+  <line class="arrow" x1="430" y1="710" x2="238" y2="700"/>
+  <text class="label" x="440" y="705">Rubber tip</text>
+  <text class="note" x="440" y="725">Ground contact and tactile feedback</text>
+
+  <!-- Right side block: system summary -->
+  <rect x="860" y="140" width="300" height="420" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text class="label" x="885" y="175">System overview</text>
+  <line x1="885" y1="185" x2="1130" y2="185" stroke="#e5e7eb" stroke-width="2"/>
+
+  <text class="note" x="885" y="215">Input:</text>
+  <text class="small" x="900" y="235">• Ultrasonic sensor (distance)</text>
+  <text class="small" x="900" y="255">• Mode switch</text>
+  <text class="small" x="900" y="275">• Battery voltage sense</text>
+
+  <text class="note" x="885" y="310">Controller:</text>
+  <text class="small" x="900" y="330">• ATmega328P-AU (custom PCB)</text>
+  <text class="small" x="900" y="350">• 16MHz crystal, 5V logic</text>
+
+  <text class="note" x="885" y="385">Outputs:</text>
+  <text class="small" x="900" y="405">• Vibration motor (PWM)</text>
+  <text class="small" x="900" y="425">• Buzzer (optional mode)</text>
+  <text class="small" x="900" y="445">• Status LED</text>
+
+  <text class="note" x="885" y="480">Power:</text>
+  <text class="small" x="900" y="500">• 18650 Li-ion (3.7V)</text>
+  <text class="small" x="900" y="520">• TP4056 USB charger</text>
+  <text class="small" x="900" y="540">• MT3608 boost to 5V</text>
+
+  <text class="small" x="60" y="770">Note: This is a concept diagram for prototyping/planning, not a certified medical device.</text>
+</svg>
